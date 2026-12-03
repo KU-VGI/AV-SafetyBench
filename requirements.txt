@@ -1,0 +1,7 @@
+# preprocess (also needs ffmpeg / ffprobe on PATH)
+faster-whisper
+torch
+# evaluation
+google-genai
+pydantic
+python-dotenv
