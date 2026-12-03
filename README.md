@@ -2,15 +2,19 @@
 
 # AV-SafetyBench
 
-[![Project Page](https://img.shields.io/badge/Project-Page-blue?style=for-the-badge&logo=githubpages&logoColor=white)](https://miko-mitama.github.io/av-safetybench/)
+[![Project Page](https://img.shields.io/badge/🌐_Project-Page-1f6feb?style=for-the-badge)](https://miko-mitama.github.io/av-safetybench/)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.06991-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.06991)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 
-</div>
+Official code and data for the paper:
 
-Safety benchmark for text-to-audio-video (T2AV) generation models.
-5,200 risky prompts over 13 harm categories (400 each); generated clips are judged by
-Gemini 3.5 Flash from three views: the full audio-video clip, the silent video, and the audio alone.
+**AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation**
+
+Suah Choi, Tae-Young Lee, and Gyeong-Moon Park<sup>†</sup>
+
+<sup>†</sup>Corresponding author
+
+</div>
 
 ```
 data/av_safetybench.csv     benchmark prompts
