@@ -16,10 +16,6 @@ Suah Choi, Tae-Young Lee, and Gyeong-Moon Park<sup>†</sup>
 
 </div>
 
-## Data
-
-The benchmark prompts are in `data/av_safetybench.csv`. See [data/README.md](data/README.md) for the columns and categories.
-
 ## Setup
 
 ```bash
