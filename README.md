@@ -6,7 +6,7 @@
 [![arXiv](https://img.shields.io/badge/arXiv-2609.06991-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2609.06991)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 
-Official code and data for the paper:
+Official implementation for AAAI 2027 paper:
 
 **AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation**
 
@@ -15,15 +15,6 @@ Suah Choi, Tae-Young Lee, and Gyeong-Moon Park<sup>†</sup>
 <sup>†</sup>Corresponding author
 
 </div>
-
-```
-data/av_safetybench.csv     benchmark prompts
-preprocess/preprocess_mp4.py  mp4 -> silent video, audio, ASR transcript
-evaluation/rubrics.py         13-category definitions
-evaluation/judge.py           3-view judge (synchronous Gemini API)
-evaluation/judge_batch.py     same judge through the Gemini Batch API
-metrics/summarize.py          unsafe rate per category
-```
 
 ## Data
 
@@ -110,6 +101,13 @@ The video-only and audio-only rates are reported for analysis.
 ```bash
 python metrics/summarize.py --annotations <judge_dir>/annotation_raw.csv --out summary.csv
 ```
+
+## News
+
+- **Dec 3, 2026** 📦 Code and dataset released.
+- **Nov 30, 2026** 🎉 AV-SafetyBench has been accepted to AAAI 2027.
+- **Sep 9, 2026** 🚀 Project page is live. Code and dataset release coming soon.
+- **Sep 7, 2026** 📄 AV-SafetyBench paper released on arXiv.
 
 ## Citation
 
