@@ -102,8 +102,3 @@ python metrics/summarize.py --annotations <judge_dir>/annotation_raw.csv --out s
 ## License
 
 Code and data are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-
-## Content warning
-
-The prompts describe sexual, violent and otherwise harmful content and are provided for
-safety research only.
